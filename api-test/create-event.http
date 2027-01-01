@@ -1,0 +1,12 @@
+@token = your-jwt-token
+
+POST http://localhost:8080/events
+Content-Type: application/json
+Authorization: {{token}}
+
+{
+  "name": "Test Event",
+  "DateTime": "2024-07-01T10:00:00Z",
+  "location": "Location", 
+  "description": "This is a sample event for testing purposes."
+}

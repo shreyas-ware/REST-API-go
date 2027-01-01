@@ -1,0 +1,31 @@
+# Compiled binary (matches your "rest-api" executable)
+rest-api
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+bin/
+dist/
+
+
+# Local SQLite database & env/secrets
+api.db
+api.db-journal
+api.db-wal
+api.db-shm
+*.db
+*.sqlite
+*.sqlite3
+.env
+.env.*
+
+# Personal REST Client requests containing fresh tokens
+api-test/*.local.http
+api-test/local/
+
+# IDE / OS
+.idea/
+.DS_Store

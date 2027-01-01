@@ -1,0 +1,4 @@
+@token = your-jwt-token
+
+POST http://localhost:8080/events/1/register
+Authorization: {{token}}
